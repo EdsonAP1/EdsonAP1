@@ -26,7 +26,7 @@
 🚀 Always learning, exploring new ideas, and building projects.
 ---
 
-### 🛠️ Tech Stack & Arsenal
+### 🛠️ 
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,go,py,react,nextjs,html,css,tailwind,nodejs,flask,fastapi,postgres,mongodb,mysql,sqlite,redis,docker,kubernetes,terraform,ansible,aws,gcp,nginx,linux,ubuntu,debian,bash,git,github,githubactions,jenkins,grafana,prometheus&theme=dark&perline=17" alt="Tech Stack" />
@@ -65,7 +65,7 @@
 
 ---
 
-### 🌐 Connect & Socials
+### 🌐 Connect 
 
 <div align="center">
 
